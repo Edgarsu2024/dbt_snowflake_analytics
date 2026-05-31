@@ -1,0 +1,9 @@
+version: 2
+
+models:
+  - name: marts_ventas_detalle
+    columns:
+      - name: venta_id
+        tests:
+          - unique
+          - not_null
